@@ -12,17 +12,3 @@ connect to the
 [McAfee Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx)
 messaging fabric for the purposes of sending/receiving events and
 invoking/providing services.
-
-## Installation
-
-To install the JavaScript client via [npm](https://www.npmjs.com/), run:
-
-```sh
-npm install @opendxl/dxl-client --save
-```
-
-To install the JavaScript client along with some examples:
-
-* Download the
-  [Latest Release](https://github.com/opendxl/opendxl-client-javascript/releases/latest).
-* Extract the release .zip file.
