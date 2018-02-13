@@ -8,9 +8,9 @@ following functionality is currently missing from the JavaScript client:
   [register_service_sync](https://opendxl.github.io/opendxl-client-python/pydoc/dxlclient.client.html#dxlclient.client.DxlClient.register_service_sync)
   &mdash; are not available in the JavaScript client. Unlike with the Python
   client, communication with the broker for JavaScript client methods like
-  [connect](https://opendxl.github.io/opendxl-client-javascript/Client.html#connect)
+  [connect](https://opendxl.github.io/opendxl-client-javascript/jsdoc/Client.html#connect)
   and
-  [subscribe](https://opendxl.github.io/opendxl-client-javascript/Client.html#subscribe)
+  [subscribe](https://opendxl.github.io/opendxl-client-javascript/jsdoc/Client.html#subscribe)
   is all done asynchronously as well. Due to the asynchronous nature of
   JavaScript and a lack of underlying support for synchronous MQTT operations in
   the [MQTT.js](https://github.com/mqttjs/MQTT.js) library that the OpenDXL
@@ -32,7 +32,7 @@ following functionality is currently missing from the JavaScript client:
   
 * The Python client randomizes the delay between client reconnect attempts.  The
   JavaScript client currently uses a fixed
-  [reconnect_delay](https://opendxl.github.io/opendxl-client-javascript/Config.html#reconnectDelay)
+  [reconnect_delay](https://opendxl.github.io/opendxl-client-javascript/jsdoc/Config.html#reconnectDelay)
   for reconnect attempts.
   
 * Unlike the Python client, the JavaScript client does not currently provide a
@@ -40,9 +40,9 @@ following functionality is currently missing from the JavaScript client:
   [connect_retries](https://opendxl.github.io/opendxl-client-python/pydoc/dxlclient.client_config.html#dxlclient.client_config.DxlClientConfig.connect_retries)
   for a client connection. The JavaScript client will indefinitely retry
   failed connection attempts until a call to either
-  [disconnect](https://opendxl.github.io/opendxl-client-javascript/Client.html#disconnect)
+  [disconnect](https://opendxl.github.io/opendxl-client-javascript/jsdoc/Client.html#disconnect)
   or
-  [destroy](https://opendxl.github.io/opendxl-client-javascript/Client.html#destroy)
+  [destroy](https://opendxl.github.io/opendxl-client-javascript/jsdoc/Client.html#destroy)
   is made.
   
 * The JavaScript client only sparingly logs messages &mdash; for successful
