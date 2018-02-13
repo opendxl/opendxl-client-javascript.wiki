@@ -22,7 +22,7 @@
   * [Response](https://opendxl.github.io/opendxl-client-javascript/jsdoc/Response.html)
   * [ErrorResponse](https://opendxl.github.io/opendxl-client-javascript/jsdoc/ErrorResponse.html)
 
-**OpenDXL Python Client Examples**
+**OpenDXL JavaScript Client Examples**
 
 * Basic
   * [[Basic Events Example]]
