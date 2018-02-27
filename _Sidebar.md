@@ -3,9 +3,6 @@
 **OpenDXL JavaScript Client**
 
 * [[Differences from the OpenDXL Python Client]]
-* [[Prerequisites]]
-* [[Installation]]
-* [[Provisioning]]
 * [Latest Release](https://github.com/opendxl/opendxl-client-javascript/releases/latest)
 * [SDK Documentation](https://opendxl.github.io/opendxl-client-javascript/jsdoc)
 * [[FAQ]]
