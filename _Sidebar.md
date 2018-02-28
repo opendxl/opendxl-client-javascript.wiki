@@ -1,6 +1,6 @@
 [[Home]]
  
-**OpenDXL JavaScript Client**
+**OpenDXL JavaScript Client (Node.js)**
 
 * [[Differences from the OpenDXL Python Client]]
 * [Latest Release](https://github.com/opendxl/opendxl-client-javascript/releases/latest)
@@ -19,7 +19,7 @@
   * [Response](https://opendxl.github.io/opendxl-client-javascript/jsdoc/Response.html)
   * [ErrorResponse](https://opendxl.github.io/opendxl-client-javascript/jsdoc/ErrorResponse.html)
 
-**OpenDXL JavaScript Client Examples**
+**OpenDXL JavaScript Client (Node.js) Examples**
 
 * Basic
   * [[Basic Events Example]]

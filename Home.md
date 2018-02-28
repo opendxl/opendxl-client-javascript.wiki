@@ -1,21 +1,21 @@
-# OpenDXL JavaScript Client
+# OpenDXL JavaScript Client (Node.js)
 
 See the navigation bar on the right for an overview of OpenDXL JavaScript
-client, and examples. See the
+Client (Node.js), and examples. See the
 [Python Client SDK Wiki](https://github.com/opendxl/opendxl-client-python/wiki/Data-Exchange-Layer-%28DXL%29-Overview)
 for an overview of the Data Exchange Layer (DXL).
 
 ## Overview
 
-The OpenDXL JavaScript Client (Node.js) enables the development of applications that
-connect to the
+The OpenDXL JavaScript Client (Node.js) enables the development of applications
+that connect to the
 [McAfee Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx)
 messaging fabric for the purposes of sending/receiving events and
 invoking/providing services.
 
 ## Installation
 
-To start using the OpenDXL JavaScript client:
+To start using the OpenDXL JavaScript Client (Node.js):
 
 * Download the
   [Latest Release](https://github.com/opendxl/opendxl-client-javascript/releases/latest).

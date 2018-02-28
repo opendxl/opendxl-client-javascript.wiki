@@ -8,4 +8,4 @@
 I do to debug them?</a>
 
 >**A:** Ensure that the
-> [prerequisites for the OpenDXL JavaScript Client](https://opendxl.github.io/opendxl-client-javascript/jsdoc/tutorial-installation.html) have been met.
+> [prerequisites for the OpenDXL JavaScript Client (Node.js)](https://opendxl.github.io/opendxl-client-javascript/jsdoc/tutorial-installation.html) have been met.
